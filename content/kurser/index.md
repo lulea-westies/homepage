@@ -4,14 +4,12 @@ description: "West Coast Swing dansklasser i Luleå. Anmäl dig till en kurs arr
 layout: "simple"
 ---
 
-| Pågående och kommande kurser                                                                                        | Start      | Lokal             | 
-|---------------------------------------------------------------------------------------------------------------------|------------|-------------------|
-| [Helggrundkurs i West Coast Swing med Luleå Westies tillfälle 1](https://onbeat.dance/lulea-westies/2026-ht-helg-1) | 2026-08-29 | Hälsans hus       |
-| [Grundkurs (Steg 1a) i West Coast Swing med Luleå Westies](https://onbeat.dance/lulea-westies/2026-ht-steg-1-a)     | 2026-08-31 | Hälsans hus       |
-| [Forsättningskurs (Steg 2) i West Coast Swing med Luleå Westies](https://onbeat.dance/lulea-westies/2026-ht-steg-2) | 2026-08-31 | Hälsans hus       |
-| [Fördjupningskurs (Steg 3) i West Coast Swing med Luleå Westies](https://onbeat.dance/lulea-westies/2026-ht-steg-3) | 2026-08-31 | Hälsans hus       |
-| [Grundkurs (Steg 1b) i West Coast Swing med Luleå Westies](https://onbeat.dance/lulea-westies/2026-ht-steg-1-b)     | 2026-10-26 | Hälsans hus       |
-| [Helgkurs med Viktoria och Robin](https://onbeat.dance/lulea-westies/viktoria-robbin-helgkurs)                      | 2026-11-14 | Bergnäsgården     |
+| Pågående och kommande kurser                                                                                        | Start      | Lokal                                                    | 
+|---------------------------------------------------------------------------------------------------------------------|------------|----------------------------------------------------------|
+| [Grundkurs (Steg 1a) i West Coast Swing med Luleå Westies](https://onbeat.dance/lulea-westies/2027-vt-steg-1-a)     | 2027-02-01 | [Hälsans hus](https://maps.app.goo.gl/rMXcuhD6BWdMQGvy6) |
+| [Forsättningskurs (Steg 2) i West Coast Swing med Luleå Westie](https://onbeat.dance/lulea-westies/2027-vt-steg-2)  | 2027-02-01 | [Hälsans hus](https://maps.app.goo.gl/rMXcuhD6BWdMQGvy6) |
+| [Fördjupningskurs (Steg 3) i West Coast Swing med Luleå Westies](https://onbeat.dance/lulea-westies/2027-vt-steg-3) | 2027-02-01 | [Hälsans hus](https://maps.app.goo.gl/rMXcuhD6BWdMQGvy6) |
+| [Grundkurs (Steg 1b) i West Coast Swing med Luleå Westies](https://onbeat.dance/lulea-westies/2027-vt-steg-1-b)     | 2027-03-22 | [Hälsans hus](https://maps.app.goo.gl/rMXcuhD6BWdMQGvy6) |
 
 ## Vanliga frågor och svar
 
