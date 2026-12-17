@@ -33,6 +33,7 @@ Socialdans handlar om att skapa en positiv upplevelse tillsammans.
 
 - **Hitta rätt nivå:** Anpassa din dans efter din partners förmåga så att ni båda kan njuta av låten.
 - **Rätten att säga nej:** Det är alltid okej att tacka nej till en dans utan att behöva ge en förklaring. Om du får ett nej, acceptera det med ett leende och fråga någon annan istället.
+- **Skippa tipsen:** Ge inte oombedd feedback eller tips.
 - **Dansens längd:** Som standard dansar vi en låt tillsammans. Vill ni dansa fler är det självklart okej om båda är med på noterna.
 
 ---
